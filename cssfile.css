@@ -1,0 +1,24 @@
+*{padding: 0px; margin: 0px;}
+
+    #outer{
+        min-height: auto;
+        width: 100%;
+    }
+    #top{
+        height: 40px;
+        width: 100%;
+        background-color: blue;
+        color: white;
+    }
+    #t1{height: 50px;
+    width: 800px;
+    float: left;
+    line-height: 40px;
+    margin-left: 150px;
+   }
+   #t2{height: 50px;
+    width: 500px;
+    float: left;
+    line-height: 40px;
+    margin-left: 50px;
+   }
